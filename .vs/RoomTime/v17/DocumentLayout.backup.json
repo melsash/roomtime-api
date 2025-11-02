@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|c:\\users\\tarih\\source\\repos\\nic-kreators\\roomtime\\roomtime.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|solutionrelative:roomtime.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|c:\\users\\tarih\\source\\repos\\nic-kreators\\roomtime\\roomtime.api\\roomtime.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|solutionrelative:roomtime.api\\roomtime.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|c:\\users\\tarih\\source\\repos\\nic-kreators\\roomtime\\roomtime.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|solutionrelative:roomtime.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|c:\\users\\tarih\\source\\repos\\nic-kreators\\roomtime\\roomtime.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|solutionrelative:roomtime.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|c:\\users\\tarih\\source\\repos\\nic-kreators\\roomtime\\roomtime.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{433897BC-DE79-4462-8C37-9BA865ACDCE1}|RoomTime.Api\\RoomTime.Api.csproj|solutionrelative:roomtime.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "RoomTime.Api\\Dockerfile",
+              "ToolTip": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Dockerfile",
+              "RelativeToolTip": "RoomTime.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-02T11:49:32.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "RoomTime.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\appsettings.json",
+              "RelativeToolTip": "RoomTime.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T11:49:28.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RoomTime.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RoomTime.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-02T11:49:24.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomTime.Api.http",
+              "DocumentMoniker": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\RoomTime.Api.http",
+              "RelativeDocumentMoniker": "RoomTime.Api\\RoomTime.Api.http",
+              "ToolTip": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\RoomTime.Api.http",
+              "RelativeToolTip": "RoomTime.Api\\RoomTime.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-02T11:49:12.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Program.cs",
+              "RelativeDocumentMoniker": "RoomTime.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\tarih\\source\\repos\\NIC-Kreators\\RoomTime\\RoomTime.Api\\Program.cs",
+              "RelativeToolTip": "RoomTime.Api\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T11:37:19.298Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
