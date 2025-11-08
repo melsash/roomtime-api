@@ -1,10 +1,8 @@
 {
   "ExpandedNodes": [
     "",
-    "\\.github",
-    "\\.idea",
     "\\RoomTime.Api"
   ],
-  "SelectedNode": "\\RoomTime.Api\\RoomTime.Api.csproj",
+  "SelectedNode": "\\RoomTime.Api\\Program.cs",
   "PreviewInSolutionExplorer": false
 }
