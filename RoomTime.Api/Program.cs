@@ -48,7 +48,7 @@ var api = app.MapGroup("/api").WithOpenApi();
 api.MapGroup("/testdocs")
    .WithTags("DocsTest")
    .MapGet("/hello", () => Results.Ok(new { message = "Hello from Scalar docs!" }))
-   .WithSummary("Пример видимого эндпоинта")
+   .WithSummary("Example of a visible endpoint")
    .AllowAnonymous();
 
 
