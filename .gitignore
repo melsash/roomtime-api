@@ -3,6 +3,9 @@ obj/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/
+
+# IDE's
 .vs/
-**/.vs/
+.idea/
 .vscode/
+
