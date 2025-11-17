@@ -3,7 +3,7 @@ version: "3.9"
 services:
   db:
     image: postgres:18
-    container_name: dev_postgres
+    container_name: dev_postgres  
     environment:
       POSTGRES_USER: devuser
       POSTGRES_PASSWORD: devpass
@@ -12,6 +12,13 @@ services:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+    restart: always
+
+  garnet:
+    image: ghcr.io/microsoft/garnet:latest
+    container_name: dev_garnet
+    ports:
+      - "8000:8000"
     restart: always
 
 volumes:
