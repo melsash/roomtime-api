@@ -28,9 +28,24 @@ services:
     volumes:
       - ./otel-collector-config.yml:/etc/otel-collector-config.yml:ro
     ports:
-      - "4317:4317"   # otlp gRPC
-      - "4318:4318"   # otlp HTTP
+      - "4317:4317"   # OTLP gRPC
+      - "4318:4318"   # OTLP HTTP
+    restart: always
+
+  grafana:
+    image: grafana/grafana:latest
+    container_name: dev_grafana
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+    depends_on:
+      - otel-collector
     restart: always
 
 volumes:
   postgres_data:
+  grafana_data:
