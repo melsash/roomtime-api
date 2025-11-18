@@ -4,6 +4,10 @@ using System.Threading;
 using System.Threading.Tasks;
 using Microsoft.OpenApi.Models;
 using Scalar.AspNetCore;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.OpenApi;
+
+
 
 public sealed class BearerSecuritySchemeTransformer : IOpenApiDocumentTransformer
 {
