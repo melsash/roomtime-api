@@ -5,6 +5,7 @@ riderModule.iml
 /_ReSharper.Caches/
 
 # IDE's
-.idea
-.vs
-.vscode
+.vs/
+.idea/
+.vscode/
+
