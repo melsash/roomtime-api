@@ -1,0 +1,20 @@
+# RoomTime API 
+
+Backend service for room booking system.
+
+## Features
+
+* JWT Authentication
+* REST API
+* Docker support
+* Swagger documentation
+
+## Tech Stack
+
+* ASP.NET Core
+* PostgreSQL
+* Docker
+
+## Run
+
+docker-compose up --build
